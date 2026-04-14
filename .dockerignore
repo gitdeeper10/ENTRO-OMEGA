@@ -1,0 +1,22 @@
+# ENTRO-OMEGA (E-LAB-10) Docker ignore
+
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.coverage
+htmlcov/
+.git/
+.gitignore
+.gitlab-ci.yml
+.github/
+docs/_build/
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+results/
+data/
+*.log
+.DS_Store

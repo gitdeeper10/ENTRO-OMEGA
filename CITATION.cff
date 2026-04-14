@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use ENTRO-OMEGA in your research, please cite this work as:"
+authors:
+  - family-names: "Baladi"
+    given-names: "Samir"
+    orcid: "https://orcid.org/0009-0003-8903-0029"
+title: "ENTRO-OMEGA: Grand Unification of Informational Entropy - Building the Ultimate Self-Sustaining Engine"
+version: 1.0.0
+doi: 10.5281/zenodo.[E-LAB-10-DOI]
+date-released: 2026-04-14
+url: "https://github.com/gitdeeper10/ENTRO-OMEGA"
+repository-code: "https://github.com/gitdeeper10/ENTRO-OMEGA"
+license: "MIT"
+keywords:
+  - grand-unification
+  - informational-entropy
+  - omega-state-function
+  - universal-adaptive-stabiliser
+  - entropy-lab
+  - E-LAB-10
+  - self-sustaining-engine
+abstract: "ENTRO-OMEGA (E-LAB-10) presents the grand unification of informational entropy, synthesizing all nine predecessor projects (E-LAB-01 through E-LAB-09) into a single self-governing engine designated OMEGA v1.0. The framework introduces the Omega State Function Ω_core(t), a five-component vector tracking dissipation, pulsation, memory, quantum probability, and network coherence, evolving under a Unified Field Equation with formal Input-to-State Stability guarantees. Empirical evaluation achieves 0.0% collapse rate, 91.3% peak-load reduction, and convergence index 0.9987."

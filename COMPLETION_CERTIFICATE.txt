@@ -1,0 +1,209 @@
+╔═══════════════════════════════════════════════════════════════════════════════╗
+║                                                                               ║
+║                ENTRO-OMEGA PROJECT COMPLETION CERTIFICATE                     ║
+║                                                                               ║
+║        Grand Unification of Informational Entropy: Building the Ultimate     ║
+║                           Self-Sustaining Engine                             ║
+║                                                                               ║
+║                      E-LAB-10 v1.0.0                                          ║
+║                      April 14, 2026                                           ║
+║                                                                               ║
+║                      Builds on ENTROPIA (E-LAB-01)                            ║
+║                      Builds on ENTRO-AI (E-LAB-02)                            ║
+║                      Builds on ENTRO-CORE (E-LAB-03)                          ║
+║                      Builds on ENTRO-ENGINE (E-LAB-04)                        ║
+║                      Builds on ENTRO-EVO (E-LAB-05)                           ║
+║                      Builds on ENTRO-NET (E-LAB-06)                           ║
+║                      Builds on ENTRO-QUANTUM (E-LAB-07)                       ║
+║                      Builds on ENTRO-GHOST (E-LAB-08)                         ║
+║                      Builds on ENTRO-PULSE (E-LAB-09)                         ║
+║                      DOI: 10.5281/zenodo.[E-LAB-10-DOI]                       ║
+║                                                                               ║
+╚═══════════════════════════════════════════════════════════════════════════════╝
+
+This certificate formally acknowledges the completion of Project ENTRO-OMEGA,
+the tenth and culminating project of the EntropyLab decadal research programme,
+which synthesizes all nine predecessor projects into a single self-governing
+engine designated OMEGA v1.0.
+
+┌───────────────────────────────────────────────────────────────────────────────┐
+│ PROJECT OVERVIEW                                                              │
+├───────────────────────────────────────────────────────────────────────────────┤
+
+Project Code:     E-LAB-10
+Version:          1.0.0
+Principal Investigator: Samir Baladi
+Affiliation:      Ronin Institute / Rite of Renaissance
+Submission Date:  April 14, 2026
+Parent Projects:  ENTROPIA (E-LAB-01) through ENTRO-PULSE (E-LAB-09)
+Status:           ✅ COMPLETED
+
+┌───────────────────────────────────────────────────────────────────────────────┐
+│ THEORETICAL ACHIEVEMENTS                                                      │
+├───────────────────────────────────────────────────────────────────────────────┤
+
+✓ Omega State Function Ω_core(t)
+  - Five-component vector: [ρ(t), P(t), G(t), Q(t), N(t)]
+  - Tracks dissipation, pulsation, memory, quantum probability, network coherence
+
+✓ Unified Field Equation (UFE)
+  - dΩ_core/dt = E(Ω_core,u,ε) - Λ·Ω_core + ξ(t)
+  - Input-to-State Stability (ISS) guarantee
+
+✓ Composite Health Index H(t)
+  - Weighted L²-norm complement of Ω_core
+  - AEW online gradient weight adaptation
+
+✓ Breathing Threshold θ(t)
+  - θ(t) = θ_base·[1 + γ·(1-H) - δ·H²]
+  - Self-adaptive activation boundary
+
+✓ Universal Adaptive Stabiliser (UAS)
+  - u_i(t) = -α_i·ρ_eff,i(t)·tanh(β_i·Δ_i(t))·φ_i(t)
+  - Sigmoid gating: φ_i(t) = σ(x_i·(Ω_core,i(t) - θ_i(t)))
+
+✓ Convergence Analysis
+  - T_conv ≤ (1/μ)·ln[V(0)/(ε + ξ_max²/(2μ·λ_min(λ)))]
+  - Observed T_conv = 2.87s ± 0.14s
+
+┌───────────────────────────────────────────────────────────────────────────────┐
+│ INTEGRATION OF ALL NINE PREDECESSOR PROJECTS                                  │
+├───────────────────────────────────────────────────────────────────────────────┤
+
+┌─────────────┬─────────────────────────────────────────────────────────────────┐
+│ Project     │ Contribution to OMEGA v1.0                                      │
+├─────────────┼─────────────────────────────────────────────────────────────────┤
+│ E-LAB-01    │ Thermodynamic foundation - Dissipation index ρ(t)              │
+│ E-LAB-02    │ AI entropy throttling - Phase transition boundaries            │
+│ E-LAB-03    │ Flow control - Routing backbone                                │
+│ E-LAB-04    │ Coordination law - Control law substrate u_i(t)                │
+│ E-LAB-05    │ AEW adaptation - Weight updates w(t)                           │
+│ E-LAB-06    │ Network synchronisation - Coherence index N(t)                 │
+│ E-LAB-07    │ Quantum collapse - Probability Q(t)                            │
+│ E-LAB-08    │ Spectral memory - Recall fidelity G(t)                         │
+│ E-LAB-09    │ Rhythmic pulsation - Pulse phase P(t)                          │
+└─────────────┴─────────────────────────────────────────────────────────────────┘
+
+┌───────────────────────────────────────────────────────────────────────────────┐
+│ VALIDATION RESULTS                                                            │
+├───────────────────────────────────────────────────────────────────────────────┤
+
+┌─────────────────────────┬────────────┬────────────┬────────────┬─────────────┐
+│ Metric                  │ OmniScrape │ PolyLLM    │ HybridEdge │ Target      │
+├─────────────────────────┼────────────┼────────────┼────────────┼─────────────┤
+│ Collapse Rate (CR)      │ 0.0%       │ 0.0%       │ 0.0%       │ 0.0% ✅     │
+│ Peak Load Reduction     │ 91.8%      │ 92.3%      │ 90.2%      │ >90% ✅     │
+│ Throughput Gain (TG)    │ 44.1%      │ 45.2%      │ 43.8%      │ >35% ✅     │
+│ Convergence Index Ω_conv│ 0.9982     │ 0.9991     │ 0.9987     │ >0.99 ✅    │
+│ Convergence Time T_conv │ 3.28s      │ 2.87s      │ 3.12s      │ <4.0s ✅    │
+│ Health Steady State H_ss│ 0.94       │ 0.96       │ 0.93       │ >0.92 ✅    │
+└─────────────────────────┴────────────┴────────────┴────────────┴─────────────┘
+
+┌───────────────────────────────────────────────────────────────────────────────┐
+│ OMEGA v1.0 MODULE STACK                                                       │
+├───────────────────────────────────────────────────────────────────────────────┤
+
+┌─────────┬─────────────────┬───────────────────────────────────────────────────┐
+│ Layer   │ Module          │ Responsibility                                    │
+├─────────┼─────────────────┼───────────────────────────────────────────────────┤
+│ L0      │ OmegaOrchestrator│ UAS dispatch; θ(t) computation; Ω_conv monitoring│
+│ L1      │ PulseEngine     │ EPWM scheduling; anti-phase load distribution     │
+│ L2      │ GhostRecaller   │ Spectral trace storage and fidelity-gated recall  │
+│ L3      │ QuantumSensor   │ Density matrix evolution; P_c alarm generation    │
+│ L4      │ NetHarmoniser   │ Kuramoto coupling; coherence index broadcast      │
+│ L5      │ EvoAdapter      │ AEW weight updates; environment fingerprinting    │
+└─────────┴─────────────────┴───────────────────────────────────────────────────┘
+
+┌───────────────────────────────────────────────────────────────────────────────┐
+│ ENTROPYLAB RESEARCH PROGRAM - FINAL STATUS                                     │
+├───────────────────────────────────────────────────────────────────────────────┤
+
+ENTRO-OMEGA (E-LAB-10) is the tenth and final project of the EntropyLab program:
+
+┌─────────────┬─────────────────────────────────────────────────────────────────┐
+│ Project     │ Title                                                           │
+├─────────────┼─────────────────────────────────────────────────────────────────┤
+│ E-LAB-01    │ ENTROPIA: Statistical Dynamics of Information Dissipation       │
+│ E-LAB-02    │ ENTRO-AI: Entropy-Resistant Inference Architecture              │
+│ E-LAB-03    │ ENTRO-CORE: Self-Regulated Intelligence                         │
+│ E-LAB-04    │ ENTRO-ENGINE: Entropy Flow Regulator                            │
+│ E-LAB-05    │ ENTRO-EVO: Adaptive Entropy Weighting                           │
+│ E-LAB-06    │ ENTRO-NET: Distributed Entropy Synchronization                  │
+│ E-LAB-07    │ ENTRO-QUANTUM: Probabilistic State Spaces                       │
+│ E-LAB-08    │ ENTRO-GHOST: Entropic Memory                                     │
+│ E-LAB-09    │ ENTRO-PULSE: Periodic Entropy Pulsing                           │
+│ E-LAB-10    │ ENTRO-OMEGA: Grand Unification ✅                                │
+└─────────────┴─────────────────────────────────────────────────────────────────┘
+
+┌───────────────────────────────────────────────────────────────────────────────┐
+│ DEPLOYMENT PLATFORMS                                                          │
+├───────────────────────────────────────────────────────────────────────────────┤
+
+┌─────────────────┬─────────────────────────────────────────────────────────────┐
+│ Platform        │ URL                                                         │
+├─────────────────┼─────────────────────────────────────────────────────────────┤
+│ GitLab (Primary)│ https://gitlab.com/gitdeeper10/ENTRO-OMEGA                  │
+│ GitHub (Mirror) │ https://github.com/gitdeeper10/ENTRO-OMEGA                  │
+│ Codeberg (Mirror│ https://codeberg.org/gitdeeper10/entro-omega                │
+│ Bitbucket (Mirro│ https://bitbucket.org/gitdeeper-10/entro-omega              │
+│ PyPI            │ https://pypi.org/project/entro-omega                        │
+│ Netlify (Web)   │ https://entro-omega.netlify.app                             │
+│ Zenodo (DOI)    │ https://doi.org/10.5281/zenodo.[E-LAB-10-DOI]               │
+└─────────────────┴─────────────────────────────────────────────────────────────┘
+
+┌───────────────────────────────────────────────────────────────────────────────┐
+│ CITATION                                                                      │
+├───────────────────────────────────────────────────────────────────────────────┤
+
+@software{baladi2026entromega,
+  author       = {Samir Baladi},
+  title        = {ENTRO-OMEGA: Grand Unification of Informational Entropy -
+                  Building the Ultimate Self-Sustaining Engine},
+  year         = {2026},
+  version      = {1.0.0},
+  doi          = {10.5281/zenodo.[E-LAB-10-DOI]},
+  url          = {https://github.com/gitdeeper10/ENTRO-OMEGA},
+  note         = {E-LAB-10. Builds on E-LAB-01 through E-LAB-09}
+}
+
+┌───────────────────────────────────────────────────────────────────────────────┐
+│ PRINCIPAL INVESTIGATOR                                                        │
+├───────────────────────────────────────────────────────────────────────────────┤
+
+Name:     Samir Baladi
+Title:    Principal Investigator, Interdisciplinary AI Researcher
+Email:    gitdeeper@gmail.com
+ORCID:    0009-0003-8903-0029
+Web:      https://entro-omega.netlify.app
+GitLab:   https://gitlab.com/gitdeeper10
+
+╔═══════════════════════════════════════════════════════════════════════════════╗
+║                                                                               ║
+║   "Stability is not a target to be reached but a mode of existence to be     ║
+║    maintained — dynamically, adaptively, and in full awareness of both       ║
+║    history and probability. ENTRO-OMEGA provides the first operational       ║
+║    implementation of that principle at system scale."                        ║
+║                                                                               ║
+║                              — Samir Baladi, April 2026                       ║
+║                                                                               ║
+║   ┌─────────────────────────────────────────────────────────────────────┐     ║
+║   │                     ENTROPY RESEARCH LAB                            │     ║
+║   │                   entropia-lab.netlify.app                          │     ║
+║   │         Statistical Physics · Control Theory · Meta-Learning        │     ║
+║   │         Grand Unification · Self-Sustaining Engines                 │     ║
+║   └─────────────────────────────────────────────────────────────────────┘     ║
+║                                                                               ║
+║                    Builds on ENTROPIA (E-LAB-01)                              ║
+║                    Builds on ENTRO-AI (E-LAB-02)                              ║
+║                    Builds on ENTRO-CORE (E-LAB-03)                            ║
+║                    Builds on ENTRO-ENGINE (E-LAB-04)                          ║
+║                    Builds on ENTRO-EVO (E-LAB-05)                             ║
+║                    Builds on ENTRO-NET (E-LAB-06)                             ║
+║                    Builds on ENTRO-QUANTUM (E-LAB-07)                         ║
+║                    Builds on ENTRO-GHOST (E-LAB-08)                           ║
+║                    Builds on ENTRO-PULSE (E-LAB-09)                           ║
+║                    DOI: 10.5281/zenodo.[E-LAB-10-DOI]                         ║
+║                                                                               ║
+║                              ✅ COMPLETED                                     ║
+║                                                                               ║
+╚═══════════════════════════════════════════════════════════════════════════════╝

@@ -1,0 +1,9 @@
+
+ENTRO-OMEGA (E-LAB-10) Core Requirements
+
+Pure Python - no mandatory external dependencies
+
+No external dependencies required
+
+For development only (see requirements-dev.txt)
+
